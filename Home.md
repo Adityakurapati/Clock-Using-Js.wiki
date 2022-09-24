@@ -1,1 +1,1 @@
-https://photos.google.com/search/_tra_/photo/AF1QipM7NvGI8dFF0vtkjQ8XZclj24Ao8u4bNbyGuaei
+![](https://photos.google.com/search/_tra_/photo/AF1QipM7NvGI8dFF0vtkjQ8XZclj24Ao8u4bNbyGuaei)
